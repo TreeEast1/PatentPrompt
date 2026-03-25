@@ -1,6 +1,6 @@
-# PatentPrompt Project Positioning
+# PatentPrompt 项目定位
 
-## Positioning
+## 项目定位
 
 `PatentPrompt` 是一个开源的知识产权写作 Prompt Library，聚焦以下能力：
 
@@ -10,7 +10,7 @@
 - 结构化表达与术语统一
 - 附图/流程图/结构图生图 prompt 设计
 
-## Not a Legal Service
+## 不是法律服务平台
 
 本项目的定位不是：
 
@@ -26,7 +26,7 @@
 - 初稿生成工具箱
 - AI 协同知识产权写作入口
 
-## Core Value
+## 核心价值
 
 项目核心价值：
 
@@ -35,7 +35,7 @@
 3. 帮助用户围绕固定模板与字段反复优化。
 4. 形成可持续迭代的 Prompt 规范和开源社区资产。
 
-## Primary Audience
+## 主要用户
 
 - 独立开发者
 - 工程师团队
@@ -43,7 +43,7 @@
 - 创业者
 - 需要做技术交底和申请材料初稿的人
 
-## Writing Tone
+## 文案风格
 
 文案风格建议：
 

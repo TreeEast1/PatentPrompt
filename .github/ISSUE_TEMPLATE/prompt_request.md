@@ -1,5 +1,5 @@
 ---
-name: Prompt request
+name: Prompt 需求
 about: 提议新增一个知识产权场景 Prompt
 title: "[Prompt] "
 labels: enhancement,prompt

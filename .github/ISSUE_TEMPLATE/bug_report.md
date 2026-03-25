@@ -1,5 +1,5 @@
 ---
-name: Bug report
+name: 问题反馈
 about: 报告仓库结构、文档链接、模板内容或格式问题
 title: "[Bug] "
 labels: bug

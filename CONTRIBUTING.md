@@ -1,4 +1,4 @@
-# Contributing to PatentPrompt
+# 参与贡献
 
 感谢你为 `PatentPrompt` 做贡献。
 
@@ -10,7 +10,7 @@
 - 修正文案、术语、目录组织
 - 提出适合国际化的双语改造方案
 
-## Contribution Principles
+## 贡献原则
 
 请尽量遵循以下原则：
 
@@ -20,7 +20,7 @@
 4. 示例中避免包含敏感、未公开或真实商业机密信息。
 5. 如涉及法规、审查规则、官方格式要求，请说明适用范围与时效性。
 
-## Recommended File Pattern
+## 推荐文件结构
 
 每类 Prompt 目录建议包含：
 
@@ -29,7 +29,7 @@
 - `advanced.md`：适合复杂输入和更高输出约束的进阶版 Prompt
 - `example.md`：示例输入、示例输出结构和使用说明
 
-## Prompt Checklist
+## Prompt 提交检查清单
 
 提交 Prompt 前，请确认至少包含：
 
@@ -42,7 +42,7 @@
 - Prompt 正文
 - 风险提醒
 
-## Pull Request Process
+## Pull Request 流程
 
 1. Fork 仓库并创建功能分支。
 2. 保持目录命名和 Markdown 风格一致。
@@ -53,13 +53,13 @@
    - 是否有边界或限制
 4. 若修改了 Prompt 规范或公共结构，请同步更新文档。
 
-## Naming Suggestions
+## 命名建议
 
 - 目录名使用英文 kebab-case。
 - 文件名优先使用固定模式：`overview.md`、`basic.md`、`advanced.md`、`example.md`。
 - 文案正文可优先中文，关键标题可保留简短英文副标题。
 
-## Community Style
+## 社区文风建议
 
 项目文风建议：
 
@@ -69,6 +69,6 @@
 - 不夸张承诺
 - 强调“初稿辅助”而非“结果担保”
 
-## Questions
+## 提交前有疑问怎么办
 
 如你不确定某个 Prompt 是否适合收录，欢迎先提 Issue 讨论。

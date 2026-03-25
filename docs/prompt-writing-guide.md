@@ -1,8 +1,8 @@
-# Prompt Writing Guide
+# Prompt 编写指南
 
 本文件定义 `PatentPrompt` 仓库中 Prompt 模板的统一写法，确保各类别内容风格一致、可维护、可扩展。
 
-## Standard Sections
+## 标准结构
 
 每个 Prompt 文件建议按以下结构组织：
 
@@ -99,7 +99,7 @@ Prompt 正文建议包含：
 - 增加特定模型优化版
 - 增加审查意见答复联动版
 
-## Recommended Markdown Template
+## 推荐 Markdown 模板
 
 ```md
 # 标题
@@ -127,7 +127,7 @@ Prompt 正文建议包含：
 ## 可扩展建议
 ```
 
-## Prompt Quality Checklist
+## Prompt 质量检查清单
 
 提交前请检查：
 

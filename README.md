@@ -1,17 +1,15 @@
 # PatentPrompt
 
-> Structured prompts for IP drafting and invention disclosure.
->
-> 面向知识产权创造与申请写作的结构化 Prompt Library。
+> 面向国内知识产权创造与申请写作的结构化 Prompt 仓库。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](./LICENSE)
-[![Language: Chinese First](https://img.shields.io/badge/Language-ZH--First-blue.svg)](./README.md)
+[![Language: 中文优先](https://img.shields.io/badge/Language-中文优先-blue.svg)](./README.md)
 [![Status: Building](https://img.shields.io/badge/Status-Initial%20Release-green.svg)](./docs/roadmap.md)
 
 **PatentPrompt** 是一个面向“知识产权文档初稿生成、结构化写作、技术方案抽取、附图 prompt 设计”的开源 Prompt Library。  
 它不替代律师、专利代理师或正式法律服务，而是帮助创作者、工程师、创业者、科研人员更高效地完成知识产权相关材料的初稿整理、结构搭建与表达优化。
 
-## Why PatentPrompt
+## 项目解决什么问题
 
 知识产权写作有三个常见痛点：
 
@@ -19,7 +17,7 @@
 2. 申请文档格式复杂，不知道该如何组织描述层次。
 3. 通用 AI 能写字，但不一定能稳定输出适合专利/软著场景的结构化结果。
 
-PatentPrompt 试图解决的问题不是“自动代写正式申请”，而是提供一组**高质量、可复用、可维护的 prompts**，帮助用户更快得到：
+PatentPrompt 试图解决的问题不是“自动代写正式申请”，而是提供一组**高质量、可复用、可维护的 Prompt 模板**，帮助用户更快得到：
 
 - 发明点提炼框架
 - 技术方案拆解框架
@@ -29,7 +27,7 @@ PatentPrompt 试图解决的问题不是“自动代写正式申请”，而是�
 - 专利附图、结构图、流程图的生图 prompt
 - 审查意见答复思路整理 prompt
 
-## Who Is It For
+## 适合谁使用
 
 - 工程师 / 发明人
 - 创业团队 / 产品团队
@@ -37,7 +35,7 @@ PatentPrompt 试图解决的问题不是“自动代写正式申请”，而是�
 - 技术写作者 / AI Prompt 设计者
 - 需要整理知识产权申请初稿的人
 
-## Current Scope
+## 当前支持范围
 
 首批收录方向：
 
@@ -49,7 +47,7 @@ PatentPrompt 试图解决的问题不是“自动代写正式申请”，而是�
 - 专利附图与流程图生图 prompt `image-prompts`
 - 审查意见答复辅助 `office-action`
 
-## Repository Structure
+## 仓库目录结构
 
 ```text
 PatentPrompt/
@@ -79,7 +77,7 @@ PatentPrompt/
 └── README.md
 ```
 
-## How To Use
+## 如何使用
 
 推荐使用方式：
 
@@ -89,21 +87,21 @@ PatentPrompt/
 4. 结合 `example.md` 和 `examples/` 对输出进行二次修订。
 5. 最终结果请务必由专业人员或申请主体自行复核。
 
-## Recommended Workflow
+## 推荐使用流程
 
-**Phase 1: Collect facts**  
+**第一步：整理事实信息**  
 先整理技术背景、创新点、实施方式、对比现有方案等基础信息。
 
-**Phase 2: Generate first draft**  
+**第二步：生成初稿**  
 使用 `prompts/` 中的 Prompt 生成结构化初稿。
 
-**Phase 3: Refine structure**  
+**第三步：修订结构**  
 对权利要求边界、摘要长度、附图说明、术语一致性进行修订。
 
-**Phase 4: Human review**  
+**第四步：人工复核**  
 交由发明人、研发负责人、代理师或法律顾问复核。
 
-## Prompt Design Standard
+## Prompt 编写规范
 
 本仓库中的每个 Prompt 文件原则上都采用统一结构：
 
@@ -121,14 +119,14 @@ PatentPrompt/
 
 详细规范见：[docs/prompt-writing-guide.md](/Users/cjl/PycharmProjects/PatentPrompt/docs/prompt-writing-guide.md)
 
-## Disclaimer
+## 注意事项与免责声明
 
 - 本项目用于**初稿生成、结构整理、表达优化与研究交流**。
 - 本项目**不是法律服务**，也**不替代专利代理、律师意见或官方申请规范**。
 - AI 输出可能存在术语不准确、保护范围不当、事实遗漏、格式偏差等风险。
 - 涉及正式申请、侵权判断、授权稳定性等问题时，请结合最新法规和专业人士意见。
 
-## Contributing
+## 欢迎贡献
 
 欢迎贡献新的 Prompt、案例、模板和改进建议。  
 提交前请先阅读：[CONTRIBUTING.md](/Users/cjl/PycharmProjects/PatentPrompt/CONTRIBUTING.md)
@@ -141,7 +139,7 @@ PatentPrompt/
 - 示例输入输出对
 - 审查意见答复与附图 prompt 优化
 
-## Roadmap
+## 后续规划
 
 当前优先级：
 
@@ -153,7 +151,6 @@ PatentPrompt/
 
 详见：[docs/roadmap.md](/Users/cjl/PycharmProjects/PatentPrompt/docs/roadmap.md)
 
-## Slogan
+## 项目口号
 
-**From invention ideas to structured IP drafts.**  
 **把技术思路整理成可写、可改、可复核的知识产权初稿。**

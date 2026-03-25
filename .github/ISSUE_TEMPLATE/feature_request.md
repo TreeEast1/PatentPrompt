@@ -1,5 +1,5 @@
 ---
-name: Feature request
+name: 功能建议
 about: 提议仓库结构、模板、国际化、示例库等改进
 title: "[Feature] "
 labels: enhancement
