@@ -6,7 +6,7 @@
 [![Language: 中文优先](https://img.shields.io/badge/Language-中文优先-blue.svg)](./README.md)
 [![Status: Building](https://img.shields.io/badge/Status-Initial%20Release-green.svg)](./docs/roadmap.md)
 
-**PatentPrompt** 是一个面向“知识产权文档初稿生成、结构化写作、技术方案抽取、附图 prompt 设计”的开源 Prompt Library。  
+**PatentPrompt** 是一个面向“知识产权文档初稿生成、结构化写作、技术方案抽取、附图 Prompt 设计”的开源 Prompt 仓库。  
 它不替代律师、专利代理师或正式法律服务，而是帮助创作者、工程师、创业者、科研人员更高效地完成知识产权相关材料的初稿整理、结构搭建与表达优化。
 
 ## 项目解决什么问题
@@ -26,6 +26,44 @@ PatentPrompt 试图解决的问题不是“自动代写正式申请”，而是�
 - 软件著作权材料撰写辅助模板
 - 专利附图、结构图、流程图的生图 prompt
 - 审查意见答复思路整理 prompt
+
+## 这个仓库里有什么
+
+当前每个类目只保留一个主 Prompt，避免版本过多、用户不知道该用哪个：
+
+- [发明专利 Prompt](/Users/cjl/PycharmProjects/PatentPrompt/prompts/invention-patent/prompt.md)
+- [实用新型专利 Prompt](/Users/cjl/PycharmProjects/PatentPrompt/prompts/utility-model/prompt.md)
+- [外观设计专利 Prompt](/Users/cjl/PycharmProjects/PatentPrompt/prompts/design-patent/prompt.md)
+- [软件著作权 Prompt](/Users/cjl/PycharmProjects/PatentPrompt/prompts/software-copyright/prompt.md)
+- [专利交底书 Prompt](/Users/cjl/PycharmProjects/PatentPrompt/prompts/disclosure/prompt.md)
+- [专利附图生成 Prompt](/Users/cjl/PycharmProjects/PatentPrompt/prompts/image-prompts/prompt.md)
+- [审查意见答复 Prompt](/Users/cjl/PycharmProjects/PatentPrompt/prompts/office-action/prompt.md)
+
+## 首页示例
+
+### 发明专利 Prompt 会输出什么
+
+以“基于多模态分析的实验室安全预警方法及系统”为例，Prompt 会引导模型输出：
+
+- 发明信息抽取
+- 发明技术要点重构
+- 保护客体建议
+- 独立权利要求策略
+- 技术领域、背景技术、发明内容、有益效果
+- 附图建议、具体实施方式、摘要
+- 潜在撰写风险与待补充信息
+
+### 专利附图 Prompt 会输出什么
+
+以“多阶段检索与答案生成方法”的流程图为例，Prompt 会引导模型输出：
+
+- 图示目标分析
+- 建议图类型
+- 附图元素清单
+- 图面布局建议
+- 可直接用于生图模型的 Prompt
+- 负面 Prompt
+- 标号与附图说明建议
 
 ## 适合谁使用
 
@@ -62,13 +100,13 @@ PatentPrompt/
 ├── examples/
 │   └── invention-patent-example.md
 ├── prompts/
-│   ├── invention-patent/
-│   ├── utility-model/
-│   ├── design-patent/
-│   ├── software-copyright/
-│   ├── disclosure/
-│   ├── image-prompts/
-│   └── office-action/
+│   ├── invention-patent/prompt.md
+│   ├── utility-model/prompt.md
+│   ├── design-patent/prompt.md
+│   ├── software-copyright/prompt.md
+│   ├── disclosure/prompt.md
+│   ├── image-prompts/prompt.md
+│   └── office-action/prompt.md
 ├── templates/
 │   ├── invention-intake-template.md
 │   └── software-copyright-intake-template.md
@@ -81,10 +119,10 @@ PatentPrompt/
 
 推荐使用方式：
 
-1. 先进入对应分类目录，阅读 `overview.md` 了解适用场景。
-2. 根据你的复杂度选择 `basic.md` 或 `advanced.md`。
-3. 先填写 `templates/` 下的输入模板，再把内容喂给模型。
-4. 结合 `example.md` 和 `examples/` 对输出进行二次修订。
+1. 先选择你的目标类目，对应打开该目录下唯一的 `prompt.md`。
+2. 根据 Prompt 中的“用户需要提供的信息”整理输入。
+3. 如有需要，先填写 `templates/` 下的输入模板，再把内容喂给模型。
+4. 根据输出结果继续补充技术细节、替代方案和附图思路。
 5. 最终结果请务必由专业人员或申请主体自行复核。
 
 ## 推荐使用流程
@@ -135,7 +173,7 @@ PatentPrompt/
 
 - 新的知识产权场景 Prompt
 - 更稳定的输出结构设计
-- 中英文双语版本
+- 面向国内申请场景的优化
 - 示例输入输出对
 - 审查意见答复与附图 prompt 优化
 
@@ -143,11 +181,11 @@ PatentPrompt/
 
 当前优先级：
 
-- 发明专利 Prompt 体系完善
-- 软件著作权 Prompt 首批可用版本
-- 专利附图/流程图 Prompt 首批模板
+- 发明专利 Prompt 持续完善
+- 软件著作权与附图 Prompt 深化
 - 示例库与填写模板完善
-- 英文镜像目录设计
+- 审查意见答复 Prompt 完善
+- 在必要范围内保留国际化空间
 
 详见：[docs/roadmap.md](/Users/cjl/PycharmProjects/PatentPrompt/docs/roadmap.md)
 

@@ -1,4 +1,4 @@
-# 专利交底书整理器（基础版）
+# 专利交底书 Prompt
 
 ## 适用对象
 
@@ -100,7 +100,3 @@ J. 代理人需进一步确认的问题
 
 - 交底书越具体，后续生成专利初稿和权利要求越稳定
 - 不清楚的模块关系、步骤触发条件和替代方式应尽量补充
-
-## 可扩展建议
-
-- 可与 [prompts/invention-patent/basic.md](/Users/cjl/PycharmProjects/PatentPrompt/prompts/invention-patent/basic.md) 联动，先交底后成稿

@@ -22,12 +22,9 @@
 
 ## 推荐文件结构
 
-每类 Prompt 目录建议包含：
+每类 Prompt 目录建议只保留一个主文件：
 
-- `overview.md`：分类介绍与使用边界
-- `basic.md`：适合快速生成初稿的基础版 Prompt
-- `advanced.md`：适合复杂输入和更高输出约束的进阶版 Prompt
-- `example.md`：示例输入、示例输出结构和使用说明
+- `prompt.md`：该类目的唯一主 Prompt
 
 ## Prompt 提交检查清单
 
@@ -56,7 +53,7 @@
 ## 命名建议
 
 - 目录名使用英文 kebab-case。
-- 文件名优先使用固定模式：`overview.md`、`basic.md`、`advanced.md`、`example.md`。
+- 文件名优先使用固定模式：`prompt.md`。
 - 文案正文可优先中文，关键标题可保留简短英文副标题。
 
 ## 社区文风建议

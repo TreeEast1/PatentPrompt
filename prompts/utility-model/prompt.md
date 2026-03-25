@@ -1,4 +1,4 @@
-# 实用新型专利初稿生成器（基础版）
+# 实用新型专利 Prompt
 
 ## 适用对象
 
@@ -93,7 +93,3 @@ H. 待补充尺寸/连接信息
 
 - 实用新型尤其依赖部件命名、连接方式和附图一致性
 - 对关键尺寸、安装位置和可替代连接形式，建议后续补足
-
-## 可扩展建议
-
-- 可与 [prompts/image-prompts/patent-drawing.md](/Users/cjl/PycharmProjects/PatentPrompt/prompts/image-prompts/patent-drawing.md) 配合生成结构示意图草稿
